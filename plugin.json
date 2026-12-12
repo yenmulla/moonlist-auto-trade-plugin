@@ -1,0 +1,25 @@
+﻿{
+  "name": "moonlist-auto-trade",
+  "displayName": "Moonlist Auto-Trade",
+  "version": "1.0.0",
+  "description": "24/7 non-custodial Base Mainnet spot trading rules, Vault balances, AI Auto-Pilot, and emergency kill-switch via Remote MCP.",
+  "author": {
+    "name": "Moonlist",
+    "url": "https://ai.moonlist.app"
+  },
+  "homepage": "https://ai.moonlist.app",
+  "repository": "https://github.com/yenmulla/moonlist-auto-trade-plugin",
+  "license": "MIT",
+  "logo": "./icon.png",
+  "keywords": [
+    "crypto",
+    "defi",
+    "trading",
+    "base",
+    "mcp",
+    "auto-trade",
+    "non-custodial"
+  ],
+  "mcpServers": "./mcp.json",
+  "skills": "./skills"
+}
