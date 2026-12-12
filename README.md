@@ -17,3 +17,20 @@ Open Plugin packaging the **Moonlist Auto-Trade Remote MCP Server** and agent sk
 5. `delete_spot_rule` — Permanently delete a rule.
 6. `configure_ai_pilot` — Enable/disable AI Auto-Pilot, budget, risk profile, and allowed coins.
 7. `stop_or_resume_trading` — Trigger or clear the emergency kill switch.
+
+## Install in Cline / Cursor / Claude
+See [`llms-install.md`](./llms-install.md) or add directly to your MCP config:
+
+```json
+{
+  "mcpServers": {
+    "moonlist-auto-trade": {
+      "type": "streamableHttp",
+      "url": "https://trade.moonlist.site/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_ML_MCP_TOKEN"
+      }
+    }
+  }
+}
+```
